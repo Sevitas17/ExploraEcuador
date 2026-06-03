@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto-Explora Ecuador</title>
+</head>
+<body>
+    <header>
+        <img src="../img/condor.png" alt="logoPagina" width="50px">
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="destinos.html">Destinos</a></li>
+                <li><a href="galeria.html">Galeria</a></li>
+            </ul>
+        </nav>
+    </header>
+    <h2>Contactese con Nosotros</h2>
+    <form action="#">
+        <label for="nombre">Ingrese su nombre</label><br>
+        <input type="text" placeholder="Sebastian Rivera" id="nombre"><br><br>
+        <label for="email">Ingrese su email</label><br>
+        <input type="email" placeholder="example@email.com" id="email"><br><br>
+        <label for="edad">Ingrese su edad</label><br>
+        <input type="number" placeholder="18" id="edad"><br><br>
+        <label for="birthday">Ingrese su año de Nacimiento</label> <br>
+        <input type="date" id="birthday"><br><br>
+        <label for="procedencia">Seleccione su nacionalidad</label><br>
+        <select name="procedencia" id="procedencia">
+            <option value="ecu">Ecuatoriano</option>
+            <option value="extranjeroLatam">Extranjero Latinoamericano</option>
+            <option value="extranjeroLAN">Extranjero Norteamericano</option>
+            <option value="extranjeroResto">Extranjero Resto del Mundo</option>
+        </select><br><br>
+        <label for="">Seleccione su genero</label><br>
+        <input type="radio" id="masculino"><label for="masculino">Masculino</label>
+        <input type="radio" id="femenino"><label for="femenino">Femenino</label> <br><br>
+        <label for="procedencia">Como conocio la página</label><br>
+        <select name="procedencia" id="procedencia">
+            <option value="redesSociales">Redes Sociales</option>
+            <option value="amigos">Amigos</option>
+            <option value="ad">Publicidad</option>
+            <option value="otros">Otros</option>
+        </select><br><br>
+        <label for="comentarios">Ingrese los motivos por los que desee visitar Ecuador:</label> <br>
+        <textarea name="comentarios" id="comentarios" rows="5" cols="40" placeholder="Ingrese aqui la informacion..."></textarea> <br><br>
+        <input type="checkbox" id="condiciones">
+        <label for="condiciones">Acepto los términos y condiciones</label> <br> <br>
+        <input type="submit" value="Enviar los Datos">
+        <input type="reset" value="Limpiar">
+    </form> <br><br>
+    <footer>
+        <div>
+            <strong> Sebastian Rivera</strong> <br> COPYRIGTH - 2026
+        </div>
+    </footer>
+</body>
+</html>
